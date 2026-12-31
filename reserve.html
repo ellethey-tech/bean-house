@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve | Bean House</title>
+  <meta name="description" content="Book a table at Bean House.">
+  <link rel="icon" href="images/hero.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Bean House</a>
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="reserve.html" class="active" aria-current="page">Reserve</a>
+      <a href="contact.html">Contact</a>
+      <button id="themeBtn">Dark / Light</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Reserve a table</h1>
+    <form id="form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" type="text">
+      <small class="error"></small>
+      <label for="email">Email</label>
+      <input id="email" type="email">
+      <small class="error"></small>
+      <label for="date">Date</label>
+      <input id="date" type="date">
+      <small class="error"></small>
+      <label for="guests">Guests (1 to 8)</label>
+      <input id="guests" type="number">
+      <small class="error"></small>
+      <button class="btn">Send request</button>
+      <p id="success" role="status"></p>
+    </form>
+  </main>
+  <footer>Bean House · A student project · 2026</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Bean House</title>
+  <meta name="description" content="Hot drinks, cold drinks and desserts at Bean House.">
+  <link rel="icon" href="images/hero.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Bean House</a>
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active" aria-current="page">Menu</a>
+      <a href="about.html">About</a>
+      <a href="reserve.html">Reserve</a>
+      <a href="contact.html">Contact</a>
+      <button id="themeBtn">Dark / Light</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Our menu</h1>
+    <label for="search">Search the menu</label>
+    <input id="search" type="search" placeholder="e.g. latte">
+    <div class="filters">
+      <button class="filter selected" data-filter="all">All</button>
+      <button class="filter" data-filter="hot">Hot</button>
+      <button class="filter" data-filter="cold">Cold</button>
+      <button class="filter" data-filter="dessert">Desserts</button>
+    </div>
+    <p id="empty" hidden>No items match your search.</p>
+    <section class="grid">
+      <article class="card item" data-type="hot"><h2>Espresso</h2><p>40 EGP</p></article>
+      <article class="card item" data-type="hot"><h2>Cappuccino</h2><p>65 EGP</p></article>
+      <article class="card item" data-type="hot"><h2>Latte</h2><p>70 EGP</p></article>
+      <article class="card item" data-type="cold"><h2>Iced Latte</h2><p>75 EGP</p></article>
+      <article class="card item" data-type="cold"><h2>Cold Brew</h2><p>80 EGP</p></article>
+      <article class="card item" data-type="cold"><h2>Mango Smoothie</h2><p>70 EGP</p></article>
+      <article class="card item" data-type="dessert"><h2>Cheesecake</h2><p>90 EGP</p></article>
+      <article class="card item" data-type="dessert"><h2>Brownie</h2><p>60 EGP</p></article>
+      <article class="card item" data-type="dessert"><h2>Cookie</h2><p>35 EGP</p></article>
+    </section>
+  </main>
+  <footer>Bean House · A student project · 2026</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
